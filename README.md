@@ -61,21 +61,21 @@
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [**user-provisioning-automation**](https://github.com/SEU-USUARIO/user-provisioning-automation) | Fluxo de onboarding que cria usuários via API a partir de um formulário e gera a folha de onboarding | Python · REST/SOAP · JavaScript |
-| [**ad-lifecycle-powershell**](https://github.com/SEU-USUARIO/ad-lifecycle-powershell) | Ativação, cópia de grupos, reset de senha e desligamento com registro em log | PowerShell · Active Directory |
-| [**python-desktop-tools**](https://github.com/SEU-USUARIO/python-desktop-tools) | Aplicações desktop com interface moderna para rotinas de TI | Python · CustomTkinter · POO |
+| [**user-provisioning-automation**](https://github.com/Pedro-Diez/user-provisioning-automation) | Fluxo de onboarding que cria usuários via API a partir de um formulário e gera a folha de onboarding | Python · REST/SOAP · JavaScript |
+| [**ad-lifecycle-powershell**](https://github.com/Pedro-Diez/ad-lifecycle-powershell) | Ativação, cópia de grupos, reset de senha e desligamento com registro em log | PowerShell · Active Directory |
+| [**python-desktop-tools**](https://github.com/Pedro-Diez/python-desktop-tools) | Aplicações desktop com interface moderna para rotinas de TI | Python · CustomTkinter · POO |
 
 ---
 
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF0033&icon_color=FF0033&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FF0033&text_color=FFFFFF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Pedro-Diez&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FF0033&icon_color=FF0033&text_color=FFFFFF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Diez&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FF0033&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO&hide_border=true&background=0A0A0A&ring=FF0033&fire=FF0033&currStreakLabel=FF0033&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pedro-Diez&hide_border=true&background=0A0A0A&ring=FF0033&fire=FF0033&currStreakLabel=FF0033&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" />
 </p>
 
 ---
