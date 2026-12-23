@@ -3,9 +3,10 @@
 <h1 align="center">Olá 👋, eu sou o Pedro Diez <sub>⛩️ PD IT Rōnin</sub></h1>
 
 <p align="center">
-  <b>TI · Automação & Integrações</b> | Python · PowerShell · APIs REST/SOAP · Active Directory · Fluig/Protheus<br>
-  Estagiário de TI · Brasil 🇧🇷
-</p>
+  <b>IT Automation & Systems Integration</b><br>
+  Python · PowerShell · JavaScript · REST & SOAP APIs<br>
+  IT Intern | Brazil 🇧🇷
+</p>  
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pedro-diez-097a19210/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FF0033" /></a>
@@ -13,17 +14,23 @@
   <img src="https://img.shields.io/badge/Aberto_a_oportunidades-FF0033?style=for-the-badge&logoColor=white" />
 </p>
 
-<p align="center"><i>「 Aprendizado contínuo · Disciplina · Tecnologia 」</i></p>
+<p align="center"><i>「 Autoditada · Disciplina · Tecnologia · AI 」</i></p>
 
 ---
 
 ### 🥷 Sobre mim
 
-- ⚙️ Automatizo o **provisionamento de usuários** (onboarding → criação de contas): de **~20 min** para **~30 s** por usuário
-- 🛡️ Crio scripts em **PowerShell** para Active Directory (onboarding, desligamento, grupos e logs)
-- 🐍 Desenvolvo em **Python** com orientação a objetos e interfaces em **CustomTkinter**
-- 📚 Estudando: APIs REST/SOAP, PostgreSQL, Git/GitHub e boas práticas de arquitetura
-- 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/pedro-diez-097a19210/)
+Profissional de TI com foco em automação, desenvolvimento e integração de sistemas.
+
+- ⚙️ Desenvolvimento de automações para processos de TI.
+- 🔗 Integração de sistemas através de APIs REST e SOAP.
+- 🐍 Desenvolvimento em Python e orientação a objetos.
+- 🛡️ Automação de Active Directory com PowerShell.
+- 💻 Desenvolvimento de formulários, datasets e workflows BPM.
+- 📚 Aprimorando conhecimentos em arquitetura de software,
+  bancos de dados e desenvolvimento back-end.
+- 🎯 Buscando oportunidades de desenvolvimento e integração
+  de sistemas.
 
 ---
 
@@ -66,11 +73,10 @@
 
 ### 🗡️ Projetos em destaque
 
-| Projeto | O que faz | Stack |
+| Projeto | Descrição | Stack |
 |---|---|---|
-| [**user-provisioning-automation**](https://github.com/Pedro-Diez/user-provisioning-automation) | Fluxo de onboarding que cria usuários via API a partir de um formulário e gera a folha de onboarding | Python · REST/SOAP · JavaScript |
-| [**ad-lifecycle-powershell**](https://github.com/Pedro-Diez/ad-lifecycle-powershell) | Ativação, cópia de grupos, reset de senha e desligamento com registro em log | PowerShell · Active Directory |
-| [**python-desktop-tools**](https://github.com/Pedro-Diez/python-desktop-tools) | Aplicações desktop com interface moderna para rotinas de TI | Python · CustomTkinter · POO |
+| https://github.com/Pedro-Diez/user-provisioning-automation | Aplicação desktop para provisionamento automatizado de usuários | Python, CustomTkinter, APIs |
+| https://github.com/Pedro-Diez/fluig-onboarding-form | Evolução da solução para uma arquitetura integrada ao workflow BPM | JavaScript, HTML, CSS, REST e SOAP |
 
 ---
 
